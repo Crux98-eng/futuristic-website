@@ -20,7 +20,7 @@ import logo_design from '../assets/logo_design.jpg'
 import artbg from '../assets/artbg.jpg'
 import techbg from '../assets/techbg.png'
 import eric from '../assets/eric.jpg'
-
+import ericV from '../assets/ericV.png'
 const Home = (props) => {
   const whatsappLink = 'https://wa.me/+260970801919?text=hello i would like to know more about future brands, i found it on wbsite'
 
@@ -35,11 +35,13 @@ const Home = (props) => {
           <header data-thq="thq-navbar" className="home-navbar">
             <img alt="image" src="/logo.svg" className="home-branding1" />
             <div data-thq="thq-burger-menu" className="home-burger-menu">
-              <div className="home-hamburger">
+              {/* <div className="home-hamburger">
                 <img alt="image" src="/hamburger.svg" className="home-icon10" />
-              </div>
+              </div> */}
             </div>
-            <div data-thq="thq-mobile-menu" className="home-mobile-menu">
+
+
+            {/* <div data-thq="thq-mobile-menu" className="home-mobile-menu">
               <div
                 data-thq="thq-mobile-menu-nav"
                 data-role="Nav"
@@ -89,7 +91,7 @@ const Home = (props) => {
                   <path d="M548 6.857v150.857h-89.714c-70.286 0-83.429 33.714-83.429 82.286v108h167.429l-22.286 169.143h-145.143v433.714h-174.857v-433.714h-145.714v-169.143h145.714v-124.571c0-144.571 88.571-223.429 217.714-223.429 61.714 0 114.857 4.571 130.286 6.857z"></path>
                 </svg>
               </div>
-            </div>
+            </div> */}
           </header>
         </header>
         <video
@@ -348,7 +350,12 @@ const Home = (props) => {
           </div>
           <div className="home-button2">
             <button className="button">
-              <span>Get started today</span>
+              <a href={`${whatsappLink}`}  
+               target="_blank"
+              rel="noopener noreferrer"
+              >
+               
+                Whattsapp Us</a>
             </button>
           </div>
         </div>
@@ -464,7 +471,7 @@ const Home = (props) => {
           <div className="home-square2"></div>
           <img
             alt="image"
-            src="/experience-1400w.png"
+            src={ericV}
             className="home-image17"
           />
         </div>
@@ -524,10 +531,10 @@ const Home = (props) => {
             </div>
           </div>
           <div className="home-testimonial2">
-            <div className="home-content19">
+            {/* <div className="home-content19">
               <span className="home-text47">Contact us</span>
              <button>whtsap</button>
-            </div>
+            </div> */}
            
           </div>
         </div>
@@ -753,8 +760,9 @@ const Home = (props) => {
             <br></br>
           </h2>
         </div>
+        <Line></Line>
         
-        <div className="home-controls2">
+        {/* <div className="home-controls2">
           <button className="home-previous2 button">
             <svg viewBox="0 0 1024 1024" className="home-icon41">
               <path d="M542.165 780.501l-225.835-225.835h494.336c23.552 0 42.667-19.115 42.667-42.667s-19.115-42.667-42.667-42.667h-494.336l225.835-225.835c16.683-16.683 16.683-43.691 0-60.331s-43.691-16.683-60.331 0l-298.667 298.667c-4.096 4.096-7.168 8.789-9.259 13.824-2.176 5.205-3.243 10.795-3.243 16.341 0 10.923 4.181 21.845 12.501 30.165l298.667 298.667c16.683 16.683 43.691 16.683 60.331 0s16.683-43.691 0-60.331z"></path>
@@ -771,7 +779,7 @@ const Home = (props) => {
               <br></br>
             </span>
           </button>
-        </div>
+        </div> */}
       </section>
        <section className="home-faq">
   <div className="home-header33">
