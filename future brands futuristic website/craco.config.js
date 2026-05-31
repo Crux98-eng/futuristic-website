@@ -9,4 +9,8 @@ module.exports = {
       },
     },
   },
+  devServer: (devServerConfig) => {
+    devServerConfig.historyApiFallback = true;
+    return devServerConfig;
+  },
 };

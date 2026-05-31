@@ -1,0 +1,77 @@
+.floating-navbar {
+  top: 24px;
+  left: 50%;
+  width: min(92vw, 980px);
+  display: flex;
+  z-index: 2000;
+  position: fixed;
+  transform: translateX(-50%);
+  align-items: center;
+  padding: 10px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+  justify-content: space-between;
+  background: rgba(5, 8, 18, 0.72);
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.34);
+  backdrop-filter: blur(18px);
+}
+
+.floating-navbar__brand {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+}
+
+.floating-navbar__brand img {
+  width: 128px;
+  height: auto;
+  display: block;
+}
+
+.floating-navbar__links {
+  gap: 6px;
+  display: flex;
+  align-items: center;
+}
+
+.floating-navbar__link {
+  color: rgba(255, 255, 255, 0.72);
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  padding: 0 18px;
+  font-size: 14px;
+  transition: 0.2s ease;
+  font-weight: 600;
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+.floating-navbar__link:hover,
+.floating-navbar__link.active {
+  color: #ffffff;
+  background: linear-gradient(135deg, rgba(132, 173, 40, 0.92), rgba(76, 195, 102, 0.82));
+}
+
+@media(max-width: 620px) {
+  .floating-navbar {
+    top: 12px;
+    gap: 10px;
+    width: calc(100vw - 24px);
+    padding: 8px;
+  }
+
+  .floating-navbar__brand img {
+    width: 92px;
+  }
+
+  .floating-navbar__links {
+    gap: 2px;
+  }
+
+  .floating-navbar__link {
+    min-height: 36px;
+    padding: 0 10px;
+    font-size: 12px;
+  }
+}
