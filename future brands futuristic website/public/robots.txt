@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://futurebrands.netlify.app.com/sitemap.xml

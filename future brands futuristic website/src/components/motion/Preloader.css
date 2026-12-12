@@ -1,0 +1,93 @@
+.fb-preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #07090b;
+  clip-path: inset(0% 0% 0% 0%);
+  overflow: hidden;
+}
+
+.fb-preloader__glow {
+  position: absolute;
+  width: min(70vw, 720px);
+  height: min(70vw, 720px);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(197, 248, 42, 0.14), rgba(48, 89, 81, 0.1) 45%, transparent 72%);
+  filter: blur(50px);
+  pointer-events: none;
+}
+
+.fb-preloader__content {
+  position: relative;
+  z-index: 1;
+  width: min(88vw, 560px);
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.fb-preloader__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.fb-preloader__logo {
+  width: 132px;
+  height: auto;
+}
+
+.fb-preloader__tag {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: rgba(255, 255, 255, 0.48);
+}
+
+.fb-preloader__counter-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.fb-preloader__status {
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  color: var(--fb-accent);
+  font-weight: 600;
+}
+
+.fb-preloader__number {
+  font-family: var(--fb-font-display);
+  font-size: clamp(56px, 11vw, 96px);
+  font-weight: 800;
+  line-height: 0.85;
+  color: #ffffff;
+  letter-spacing: -0.04em;
+}
+
+.fb-preloader__percent {
+  font-size: 0.35em;
+  color: var(--fb-accent);
+  margin-left: 4px;
+}
+
+.fb-preloader__track {
+  width: 100%;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.fb-preloader__bar {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, #305951, var(--fb-accent));
+  transform-origin: left center;
+  transform: scaleX(0);
+}

@@ -1,39 +1,28 @@
-.not-found-container1 {
-  width: 100%;
+.fb-not-found {
+  min-height: 82vh;
   display: flex;
-  overflow: auto;
-  min-height: 100vh;
-  align-items: center;
   flex-direction: column;
-  justify-content: center;
-}
- 
-.not-found-container2 {
-  display: flex;
-  position: relative;
   align-items: center;
-  flex-direction: column;
   justify-content: center;
-}
- 
-.not-found-text2 {
-  color: rgb(38, 38, 38);
-  font-size: 252px;
-  margin-top: -20px;
-  font-weight: 900;
-  margin-bottom: -20px;
-  letter-spacing: -20px;
-}
- 
-.not-found-container3 {
-  width: 421px;
-  display: flex;
-  align-items: center;
-  flex-direction: column;
-  justify-content: center;
-}
- 
-.not-found-text3 {
   text-align: center;
-  font-weight: 400;
+  padding: 140px 24px 80px;
+  gap: 20px;
+}
+
+.fb-not-found h1 {
+  margin: 0;
+  font-family: var(--fb-font-display);
+  font-size: clamp(92px, 18vw, 220px);
+  font-weight: 800;
+  line-height: 0.88;
+  letter-spacing: -0.05em;
+  color: var(--fb-accent);
+}
+
+.fb-not-found p {
+  margin: 0 0 12px;
+  max-width: 480px;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--fb-text-muted);
 }
