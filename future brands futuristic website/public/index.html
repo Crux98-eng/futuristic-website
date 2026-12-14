@@ -1,22 +1,146 @@
-<!DOCTYPE html>
+
+<!doctype html>
 <html lang="en">
   <head>
-    <title>FutureBrands — Digital Design, Branding &amp; Development Studio</title>
+    <!-- Essential document metadata -->
+    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <!-- Primary SEO -->
+    <title>FutureBrands | Graphic Design, Branding & Software Development</title>
+
     <meta
       name="description"
-      content="FutureBrands — Turning futuristic ideas into reality. We design, brand, create, and code sleek digital experiences."
+      content="FutureBrands is a creative digital studio specialising in graphic design, brand identity, visual communication and software development. We turn ambitious ideas into meaningful digital experiences."
     />
-    <meta property="twitter:card" content="summary_large_image" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow" />
+    <meta name="author" content="FutureBrands" />
+    <meta name="application-name" content="FutureBrands" />
+    <meta name="language" content="English" />
+    <meta name="theme-color" content="#0B0B0F" />
+    <meta name="color-scheme" content="dark light" />
+
+    <!-- Canonical URL: replace with your actual Netlify URL -->
     <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700;800&family=Syne:wght@500;600;700;800&display=swap"
+      rel="canonical"
+      href="https://futurebrands.netlify.app/"
     />
+
+    <!-- Search engine verification -->
+    <!-- Add your actual Google Search Console verification code here -->
+    <!-- <meta name="google-site-verification" content="YOUR_VERIFICATION_CODE" /> -->
+
+    <!-- Favicons and brand identity -->
+    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+    <link rel="alternate icon" href="/logo.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/logo.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Open Graph: Facebook, WhatsApp, LinkedIn -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="FutureBrands" />
+    <meta property="og:title" content="FutureBrands | Creative Design & Digital Innovation" />
+    <meta
+      property="og:description"
+      content="We transform ambitious ideas into powerful brands, compelling visual identities and innovative digital experiences."
+    />
+    <meta
+      property="og:url"
+      content="https://futurebrands.netlify.app/"
+    />
+    <meta property="og:locale" content="en_ZM" />
+    <meta
+      property="og:image"
+      content="https://futurebrands.netlify.app/src/assets/futurebrands-social-preview.jpg"
+    />
+    <meta
+      property="og:image:alt"
+      content="FutureBrands — Graphic Design, Branding and Software Development"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter / X cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="FutureBrands | Creative Design & Digital Innovation" />
+    <meta
+      name="twitter:description"
+      content="Building powerful brands and innovative digital experiences through creative design and technology."
+    />
+    <meta
+      name="twitter:image"
+      content="https://futurebrands.netlify.app/src/assets/futurebrands-social-preview.jpg"
+    />
+
+    <!-- Performance: font connections -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+
+    <!-- Typography -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700;800&family=Syne:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured data: FutureBrands organisation and website -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://futurebrands.netlify.app/#organization",
+            "name": "FutureBrands",
+            "url": "https://futurebrands.netlify.app/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://futurebrands.netlify.app/images/futurebrands-logo.svg"
+            },
+            "description": "FutureBrands is a creative digital studio specialising in graphic design, brand identity, visual communication and software development.",
+            "knowsAbout": [
+              "Graphic Design",
+              "Brand Identity Design",
+              "Visual Communication",
+              "Logo Design",
+              "Digital Design",
+              "Software Development",
+              "Web Development"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://futurebrands.netlify.app/#website",
+            "url": "https://futurebrands.netlify.app/",
+            "name": "FutureBrands",
+            "publisher": {
+              "@id": "https://futurebrands.netlify.app/#organization"
+            },
+            "inLanguage": "en"
+          }
+        ]
+      }
+    </script>
   </head>
+
   <body>
-    <div id="app"></div>
+    <div id="app">
+      <noscript>
+        <p>
+          FutureBrands is a creative digital studio specialising in
+          graphic design, branding, visual communication and software
+          development. Please enable JavaScript to experience our website.
+        </p>
+      </noscript>
+    </div>
+
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
+```

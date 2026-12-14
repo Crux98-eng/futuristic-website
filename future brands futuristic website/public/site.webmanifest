@@ -1,0 +1,16 @@
+{
+  "name": "FutureBrands",
+  "short_name": "FutureBrands",
+  "description": "Graphic Design, Branding and Software Development",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0B0F",
+  "theme_color": "#0B0B0F",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
