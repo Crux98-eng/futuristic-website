@@ -27,7 +27,7 @@
 .fb-wheel-stage {
   position: relative;
   width: 100%;
-  background: linear-gradient(180deg, #b8b9bc 0%, #c6c7ca 86%, #0b0d10 100%);
+  background: var(--fb-bg);
 }
 
 .fb-wheel-pin {
@@ -40,7 +40,9 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(180deg, #b7b8bb 0%, #c5c6c8 100%);
+  background:
+    radial-gradient(ellipse at 50% 46%, rgba(48, 89, 81, 0.2), transparent 58%),
+    var(--fb-bg);
   user-select: none;
   touch-action: pan-y;
 }
@@ -77,7 +79,7 @@
   font-weight: 800;
   line-height: 0.88;
   letter-spacing: -0.045em;
-  color: #2f3136;
+  color: var(--fb-text);
 }
 
 .fb-wheel-title__subline {
@@ -86,11 +88,11 @@
   font-size: clamp(9px, 0.9vw, 11px);
   font-weight: 700;
   letter-spacing: 0.18em;
-  color: #3f4248;
+  color: var(--fb-text-muted);
 }
 
 .fb-wheel-title__motion {
-  color: #2f3136;
+  color: var(--fb-accent);
 }
 
 .fb-wheel-viewport {
@@ -105,13 +107,13 @@
 
 .fb-wheel-card {
   position: absolute;
-  width: clamp(235px, 28vw, 415px);
+  width: clamp(150px, 15.5vw, 300px);
   aspect-ratio: 4 / 3;
-  border-radius: 6px;
+  border-radius: 8px;
   overflow: hidden;
-  border: 1px solid rgba(0, 0, 0, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.12);
   background: #14161a;
-  box-shadow: 0 28px 65px rgba(0, 0, 0, 0.28);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.42);
   cursor: pointer;
   outline: none;
   will-change: transform, opacity;
@@ -121,8 +123,8 @@
 
 .fb-wheel-card.is-front,
 .fb-wheel-card:hover {
-  border-color: rgba(11, 13, 16, 0.45);
-  box-shadow: 0 38px 85px rgba(0, 0, 0, 0.36);
+  border-color: rgba(197, 248, 42, 0.3);
+  box-shadow: 0 32px 90px rgba(0, 0, 0, 0.54), 0 0 36px rgba(197, 248, 42, 0.08);
 }
 
 .fb-wheel-card img {
@@ -134,44 +136,6 @@
 
 .fb-wheel-card:hover img {
   transform: scale(1.05);
-}
-
-.fb-wheel-card__hover-tag {
-  position: absolute;
-  left: 14px;
-  right: 14px;
-  bottom: 14px;
-  padding: 10px 14px;
-  border-radius: 10px;
-  background: rgba(11, 13, 16, 0.82);
-  backdrop-filter: blur(10px);
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  opacity: 0;
-  transform: translateY(8px);
-  transition: opacity 0.25s ease, transform 0.25s ease;
-  pointer-events: none;
-}
-
-.fb-wheel-card:hover .fb-wheel-card__hover-tag {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-.fb-wheel-card__hover-tag span {
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--fb-accent);
-}
-
-.fb-wheel-card__hover-tag strong {
-  font-family: var(--fb-font-display);
-  font-size: 14px;
-  font-weight: 700;
-  color: #ffffff;
 }
 
 /* Bottom Wheel HUD */
@@ -191,52 +155,10 @@
 .fb-wheel-hud__note {
   margin: 0;
   max-width: 280px;
-  font-size: 12px;
-  line-height: 1.5;
-  color: #26282c;
-  font-weight: 500;
-}
-
-.fb-wheel-hud__controls {
-  pointer-events: auto;
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  padding: 6px 10px;
-  border-radius: 999px;
-  border: 1px solid rgba(0, 0, 0, 0.16);
-  background: rgba(16, 18, 22, 0.86);
-  backdrop-filter: blur(14px);
-}
-
-.fb-wheel-btn {
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  background: rgba(255, 255, 255, 0.06);
-  color: #ffffff;
-  font-size: 14px;
-  cursor: pointer;
-  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
-}
-
-.fb-wheel-btn:hover {
-  background: var(--fb-accent);
-  border-color: var(--fb-accent);
-  color: #090b0d;
-}
-
-.fb-wheel-counter {
-  font-size: 12px;
-  font-weight: 600;
-  color: rgba(255, 255, 255, 0.78);
-  white-space: nowrap;
-  padding: 0 4px;
-}
-
-.fb-wheel-counter strong {
-  color: var(--fb-accent);
+  font-size: 15px;
+  line-height: 1.25;
+  color: var(--fb-text-muted);
+  font-weight: 400;
 }
 
 .fb-wheel-archive-link {
@@ -246,12 +168,13 @@
   gap: 10px;
   padding: 0 0 6px;
   border: 0;
-  border-bottom: 1px solid #26282c;
+  border-bottom: 1px solid rgba(197, 248, 42, 0.5);
   background: transparent;
-  color: #1c1e22;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.12em;
+  color: var(--fb-accent);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: -0.04em;
   text-transform: uppercase;
   cursor: pointer;
   transition: opacity 0.25s ease, transform 0.25s ease;
@@ -567,6 +490,6 @@
   }
 
   .fb-wheel-archive-link {
-    display: none;
+    display: inline-flex;
   }
 }
